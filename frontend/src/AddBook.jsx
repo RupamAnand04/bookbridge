@@ -1,7 +1,8 @@
-
 import { useState, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import axios from 'axios'
+
+const API_BASE_URL = 'https://bookbridge-backend-4w8m.onrender.com'
 
 function AddBook({ onBookAdded }) {
   const navigate = useNavigate()
@@ -59,7 +60,7 @@ function AddBook({ onBookAdded }) {
 
     try {
       await axios.post(
-        'http://localhost:8000/api/books',
+        `${API_BASE_URL}/api/books`,
         {
           title: formData.title.trim(),
           author: formData.author.trim(),
