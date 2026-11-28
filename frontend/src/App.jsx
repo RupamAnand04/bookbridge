@@ -16,7 +16,7 @@ import AuthPage from './AuthPage'
 import RequestsPanel from './RequestsPanel'
 import SmartBookAssistant from './components/SmartBookAssistant'
 
-const API_URL = 'http://localhost:8000/api'
+const API_URL = 'https://bookbridge-backend-4w8m.onrender.com/api'
 const OPEN_LIBRARY_API = 'https://openlibrary.org/search.json'
 const BOOKS_PER_PAGE = 6
 const discoveryCache = new Map()

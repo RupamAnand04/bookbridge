@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react'
 import axios from 'axios'
 
 const API_URL =
-  import.meta.env.VITE_API_URL || 'http://localhost:8000/api'
+  import.meta.env.VITE_API_URL || 'https://bookbridge-backend-4w8m.onrender.com/api'
 
 function getAuthToken() {
   return (

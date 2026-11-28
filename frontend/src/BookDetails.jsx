@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback, useMemo } from 'react'
 import { Link, useParams, useNavigate } from 'react-router-dom'
 import axios from 'axios'
 
-const API_URL = 'http://localhost:8000/api'
+const API_URL = 'https://bookbridge-backend-4w8m.onrender.com/api'
 
 const CONDITION_GUIDES = {
   New: 'Unread / brand-new copy with crisp pages and intact binding.',
