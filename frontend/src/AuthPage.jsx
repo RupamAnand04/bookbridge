@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import axios from 'axios'
 
 const API_URL =
-  import.meta.env.VITE_API_URL || 'http://localhost:8000/api'
+  import.meta.env.VITE_API_URL || 'https://bookbridge-backend-4w8m.onrender.com/api'
 
 function AuthPage({ mode = 'login', onAuthSuccess }) {
   const navigate = useNavigate()
@@ -48,7 +48,7 @@ function AuthPage({ mode = 'login', onAuthSuccess }) {
       const response = await axios.post(
         `${API_URL}/auth/${endpoint}`,
         payload,
-        { timeout: 15000 }
+        { timeout: 45000 }
       )
 
       const { token, user } = response.data || {}
